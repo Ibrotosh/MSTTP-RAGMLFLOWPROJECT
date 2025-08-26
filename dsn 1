@@ -1,0 +1,2 @@
+pip install promptflow
+promptflow init .
